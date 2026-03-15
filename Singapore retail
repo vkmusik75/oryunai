@@ -1,0 +1,491 @@
+<div style="font-family:Arial, Helvetica, sans-serif; margin:0; padding:0; background:#05070A; color:#F3F0F2;">
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+
+.oryun-wrap{
+  max-width:1240px;
+  margin:0 auto;
+  padding:0 28px;
+}
+
+.oryun-hero{
+  background:#05070A;
+  padding:72px 0 40px;
+}
+
+.oryun-title{
+  font-family:'Anton', sans-serif;
+  font-size:100px;
+  line-height:.84;
+  letter-spacing:1px;
+  text-transform:uppercase;
+  margin:0 0 22px;
+  color:#F3F0F2;
+  max-width:920px;
+}
+
+.oryun-sub{
+  font-size:20px;
+  line-height:1.7;
+  color:#BEB7BE;
+  max-width:860px;
+  margin:0 0 28px;
+}
+
+.oryun-divider{
+  height:1px;
+  background:rgba(255,255,255,.10);
+  margin:18px 0 34px;
+}
+
+.oryun-metric-row{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:14px;
+}
+
+.oryun-metric{
+  background:#0C0D12;
+  border:1px solid rgba(255,255,255,.08);
+  padding:22px 18px 18px;
+  min-height:100px;
+}
+
+.oryun-metric-num{
+  font-size:32px;
+  line-height:1;
+  font-weight:800;
+  color:#63D0B3;
+  margin-bottom:10px;
+}
+
+.oryun-metric-label{
+  font-size:13px;
+  line-height:1.4;
+  color:#7B7580;
+  text-transform:uppercase;
+}
+
+.oryun-section{
+  padding:26px 0 50px;
+}
+
+.oryun-section-title{
+  font-family:'Anton', sans-serif;
+  font-size:40px;
+  line-height:1.02;
+  letter-spacing:.5px;
+  text-transform:uppercase;
+  margin:0 0 22px;
+  color:#F3F0F2;
+}
+
+.oryun-grid-3{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:16px;
+}
+
+.oryun-grid-2{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:16px;
+}
+
+.oryun-card{
+  background:#0C0D12;
+  border:1px solid rgba(255,255,255,.08);
+  padding:24px 22px;
+  min-height:280px;
+}
+
+.oryun-tag{
+  font-size:12px;
+  line-height:1.2;
+  text-transform:uppercase;
+  margin:0 0 16px;
+  letter-spacing:.4px;
+  font-weight:700;
+}
+
+.tag-green{color:#63D0B3;}
+.tag-gold{color:#E1B64E;}
+.tag-pink{color:#E596AF;}
+.tag-blue{color:#7FB8FF;}
+.tag-orange{color:#E39A64;}
+
+.oryun-card-title{
+  font-family:'Anton', sans-serif;
+  font-size:28px;
+  line-height:1;
+  letter-spacing:.2px;
+  color:#F3F0F2;
+  margin:0 0 8px;
+}
+
+.oryun-card-sub{
+  font-size:14px;
+  color:#8A8490;
+  margin:0 0 16px;
+}
+
+.oryun-card-body{
+  font-size:16px;
+  line-height:1.72;
+  color:#C8C2C8;
+  margin:0 0 16px;
+}
+
+.oryun-implication{
+  font-size:15px;
+  line-height:1.68;
+  color:#CFC9CF;
+  margin:0;
+}
+
+.oryun-implication b{
+  color:#F3F0F2;
+}
+
+.oryun-summary{
+  background:#0A1116;
+  border:1px solid rgba(99,208,179,.16);
+  padding:26px 24px;
+  margin-top:22px;
+}
+
+.oryun-summary h3{
+  margin:0 0 10px;
+  font-family:'Anton', sans-serif;
+  font-size:26px;
+  line-height:1;
+  color:#63D0B3;
+  text-transform:uppercase;
+  letter-spacing:.4px;
+}
+
+.oryun-summary p{
+  margin:0;
+  font-size:17px;
+  line-height:1.78;
+  color:#D7D1D7;
+}
+
+.oryun-footer{
+  background:#0A1116;
+  border:1px solid rgba(255,255,255,.08);
+  padding:28px 24px;
+  margin-top:22px;
+}
+
+.oryun-footer h3{
+  margin:0 0 12px;
+  font-family:'Anton', sans-serif;
+  font-size:30px;
+  line-height:.98;
+  text-transform:uppercase;
+  color:#F3F0F2;
+}
+
+.oryun-footer p{
+  margin:0;
+  font-size:17px;
+  line-height:1.8;
+  color:#CBC5CB;
+}
+
+@media (max-width: 980px){
+  .oryun-title{font-size:56px;line-height:.9;}
+  .oryun-section-title{font-size:32px;}
+  .oryun-metric-row,.oryun-grid-3,.oryun-grid-2{grid-template-columns:1fr;}
+  .oryun-sub{font-size:18px;}
+  .oryun-card{min-height:auto;}
+}
+</style>
+
+<!-- HERO -->
+<section class="oryun-hero">
+  <div class="oryun-wrap">
+    <h1 class="oryun-title">
+      Singapore Retail<br>
+      Consumer<br>
+      Reset
+    </h1>
+    <p class="oryun-sub">
+      How behavioural fluidity, selective spending and platform-led discovery are reshaping retail strategy in Singapore’s new consumer era.
+    </p>
+
+    <div class="oryun-divider"></div>
+
+    <div class="oryun-metric-row">
+      <div class="oryun-metric">
+        <div class="oryun-metric-num">5</div>
+        <div class="oryun-metric-label">Macro Trends</div>
+      </div>
+      <div class="oryun-metric">
+        <div class="oryun-metric-num">4</div>
+        <div class="oryun-metric-label">Consumer Shifts</div>
+      </div>
+      <div class="oryun-metric">
+        <div class="oryun-metric-num">6+</div>
+        <div class="oryun-metric-label">Strategy Signals</div>
+      </div>
+      <div class="oryun-metric">
+        <div class="oryun-metric-num">2026</div>
+        <div class="oryun-metric-label">Planning Horizon</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 01 -->
+<section class="oryun-section">
+  <div class="oryun-wrap">
+    <h2 class="oryun-section-title">01 · Macro Trends</h2>
+
+    <div class="oryun-grid-3">
+      <div class="oryun-card">
+        <div class="oryun-tag tag-green">Accelerating</div>
+        <h3 class="oryun-card-title">Fluid Consumption</h3>
+        <p class="oryun-card-sub">Behaviour over identity</p>
+        <p class="oryun-card-body">
+          Consumers are no longer following stable category roles. The same shopper may trade up in beauty, seek value in groceries, rent fashion and optimise household spending digitally.
+        </p>
+        <p class="oryun-implication"><b>Implication:</b> Traditional segmentation models are becoming less reliable than behavioural interpretation.</p>
+      </div>
+
+      <div class="oryun-card">
+        <div class="oryun-tag tag-gold">Growth Phase</div>
+        <h3 class="oryun-card-title">Access Over Ownership</h3>
+        <p class="oryun-card-sub">From possession to optionality</p>
+        <p class="oryun-card-body">
+          Rental, resale and circular models are normalising a new value logic in which ownership is no longer always the end goal.
+        </p>
+        <p class="oryun-implication"><b>Implication:</b> Retailers built around permanence may need to rethink what exactly they are selling: utility, status, access or relevance.</p>
+      </div>
+
+      <div class="oryun-card">
+        <div class="oryun-tag tag-green">Mainstream</div>
+        <h3 class="oryun-card-title">Platform Discovery</h3>
+        <p class="oryun-card-sub">Desire is built elsewhere</p>
+        <p class="oryun-card-body">
+          Social ecosystems, creators and marketplace search increasingly shape what consumers want before they ever enter a store.
+        </p>
+        <p class="oryun-implication"><b>Implication:</b> Physical retail is becoming a validation and conversion layer, not always the first point of discovery.</p>
+      </div>
+
+      <div class="oryun-card">
+        <div class="oryun-tag tag-pink">Emerging</div>
+        <h3 class="oryun-card-title">Selective Premium</h3>
+        <p class="oryun-card-sub">Fewer purchases, higher justification</p>
+        <p class="oryun-card-body">
+          Consumers are not necessarily retreating from spending. They are becoming more deliberate about where they still believe premium value is worth paying for.
+        </p>
+        <p class="oryun-implication"><b>Implication:</b> Frequency can soften while average ticket value rises in categories tied to identity, wellness or gifting.</p>
+      </div>
+
+      <div class="oryun-card">
+        <div class="oryun-tag tag-green">Consumer-Led</div>
+        <h3 class="oryun-card-title">Experience Competition</h3>
+        <p class="oryun-card-sub">Products vs moments</p>
+        <p class="oryun-card-body">
+          Dining, wellness, travel and leisure are competing directly with traditional discretionary product categories for consumer attention and budget.
+        </p>
+        <p class="oryun-implication"><b>Implication:</b> Retail spaces must justify visits through community, discovery or service — not just assortment.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 02 -->
+<section class="oryun-section">
+  <div class="oryun-wrap">
+    <h2 class="oryun-section-title">02 · Consumer Shifts</h2>
+
+    <div class="oryun-grid-2">
+      <div class="oryun-card">
+        <div class="oryun-tag tag-blue">Behavioural Signal</div>
+        <h3 class="oryun-card-title">Mission-Led Visits</h3>
+        <p class="oryun-card-sub">Purpose before browsing</p>
+        <p class="oryun-card-body">
+          More physical visits are now shaped by clearer objectives: testing a product, collecting a purchase, socialising, eating, gifting or validating a choice already made elsewhere.
+        </p>
+        <p class="oryun-implication"><b>Implication:</b> Store success increasingly depends on serving a specific mission, not generic footfall conversion.</p>
+      </div>
+
+      <div class="oryun-card">
+        <div class="oryun-tag tag-orange">Behavioural Signal</div>
+        <h3 class="oryun-card-title">Value Layering</h3>
+        <p class="oryun-card-sub">Trade up and trade down at once</p>
+        <p class="oryun-card-body">
+          Consumers can optimise essentials aggressively while still spending on small luxuries, functional wellness or emotionally resonant categories.
+        </p>
+        <p class="oryun-implication"><b>Implication:</b> Retailers must read basket behaviour category-by-category, not through blunt “premium vs value” assumptions.</p>
+      </div>
+
+      <div class="oryun-card">
+        <div class="oryun-tag tag-green">Behavioural Signal</div>
+        <h3 class="oryun-card-title">Confidence Through Validation</h3>
+        <p class="oryun-card-sub">Physical reassurance still matters</p>
+        <p class="oryun-card-body">
+          Even digitally fluent consumers still use stores for tactile confidence, reassurance and product trial — especially in categories where performance or fit matters.
+        </p>
+        <p class="oryun-implication"><b>Implication:</b> Physical retail remains valuable, but increasingly as a trust environment rather than a purely transactional one.</p>
+      </div>
+
+      <div class="oryun-card">
+        <div class="oryun-tag tag-pink">Behavioural Signal</div>
+        <h3 class="oryun-card-title">Episodic Loyalty</h3>
+        <p class="oryun-card-sub">Repeat no longer means permanent</p>
+        <p class="oryun-card-body">
+          Loyalty is becoming more contextual and less fixed. Consumers return when relevance, timing, value or ease align — not simply because a brand once won them over.
+        </p>
+        <p class="oryun-implication"><b>Implication:</b> Loyalty programmes need to evolve from points mechanics toward ecosystem usefulness and personalised timing.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 -->
+<section class="oryun-section">
+  <div class="oryun-wrap">
+    <h2 class="oryun-section-title">03 · Strategy</h2>
+
+    <div class="oryun-grid-3">
+      <div class="oryun-card">
+        <div class="oryun-tag tag-green">Priority</div>
+        <h3 class="oryun-card-title">Design For Behavioural Complexity</h3>
+        <p class="oryun-card-sub">Move beyond static segments</p>
+        <p class="oryun-card-body">
+          Retailers need to track how consumers move between channels, price tiers and purchase missions rather than relying on legacy demographic assumptions.
+        </p>
+        <p class="oryun-implication"><b>Implication:</b> The next advantage comes from understanding when behaviour changes meaningfully, not just noticing it after the fact.</p>
+      </div>
+
+      <div class="oryun-card">
+        <div class="oryun-tag tag-gold">Priority</div>
+        <h3 class="oryun-card-title">Rethink Store Roles</h3>
+        <p class="oryun-card-sub">Every location needs a job</p>
+        <p class="oryun-card-body">
+          Orchard, Tampines and Jurong should not necessarily serve the same mission. Retailers need sharper role definitions by catchment, traffic type and economic context.
+        </p>
+        <p class="oryun-implication"><b>Implication:</b> Network performance improves when stores are treated as distinct strategic assets, not interchangeable units.</p>
+      </div>
+
+      <div class="oryun-card">
+        <div class="oryun-tag tag-blue">Priority</div>
+        <h3 class="oryun-card-title">Compete On Relevance</h3>
+        <p class="oryun-card-sub">Precision beats abundance</p>
+        <p class="oryun-card-body">
+          In a platform-driven market, endless assortment is no longer a differentiator by itself. What matters more is curation, trust, timing and context.
+        </p>
+        <p class="oryun-implication"><b>Implication:</b> Sharper assortment logic may outperform broader range in a more intentional consumption environment.</p>
+      </div>
+    </div>
+
+    <div class="oryun-summary">
+      <h3>Summary</h3>
+      <p>
+        The new consumer era does not reduce the value of physical retail. It changes the terms under which that value is created. Stores now need to serve clearer missions, product decisions need to reflect more fluid behaviour, and strategy needs to move earlier — before behavioural shifts fully show up in headline numbers.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- 04 -->
+<section class="oryun-section">
+  <div class="oryun-wrap">
+    <h2 class="oryun-section-title">04 · Technology</h2>
+
+    <div class="oryun-grid-2">
+      <div class="oryun-card">
+        <div class="oryun-tag tag-green">Transformation</div>
+        <h3 class="oryun-card-title">Assortment Intelligence</h3>
+        <p class="oryun-card-sub">From national averages to local signals</p>
+        <p class="oryun-card-body">
+          AI-enabled planning can help retailers move beyond broad demand assumptions and localise assortments by mission, neighbourhood, traffic mix and spend sensitivity.
+        </p>
+        <p class="oryun-implication"><b>Implication:</b> Assortment becomes a decision system — not just a merchandising exercise.</p>
+      </div>
+
+      <div class="oryun-card">
+        <div class="oryun-tag tag-blue">Transformation</div>
+        <h3 class="oryun-card-title">Predictive Replenishment</h3>
+        <p class="oryun-card-sub">Better flow, lower waste</p>
+        <p class="oryun-card-body">
+          More dynamic stock planning can improve in-stock performance without unnecessarily increasing working capital intensity in a margin-sensitive market.
+        </p>
+        <p class="oryun-implication"><b>Implication:</b> Retail technology is becoming a margin strategy, not just a consumer experience enhancer.</p>
+      </div>
+
+      <div class="oryun-card">
+        <div class="oryun-tag tag-gold">Transformation</div>
+        <h3 class="oryun-card-title">Decision Infrastructure</h3>
+        <p class="oryun-card-sub">Seeing pressure earlier</p>
+        <p class="oryun-card-body">
+          Retailers are increasingly using dashboards, simulation tools and network intelligence to respond faster to footfall, tourism or promotional shifts.
+        </p>
+        <p class="oryun-implication"><b>Implication:</b> The strongest technology investments are those that improve decision quality across the operating model.</p>
+      </div>
+
+      <div class="oryun-card">
+        <div class="oryun-tag tag-pink">Transformation</div>
+        <h3 class="oryun-card-title">Labour Enablement</h3>
+        <p class="oryun-card-sub">Efficiency with service quality</p>
+        <p class="oryun-card-body">
+          In a labour-constrained environment, the most valuable systems may be those that free frontline teams to focus on higher-value interactions rather than repetitive operational tasks.
+        </p>
+        <p class="oryun-implication"><b>Implication:</b> Technology can improve both experience and economics when aligned to store mission.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 -->
+<section class="oryun-section">
+  <div class="oryun-wrap">
+    <h2 class="oryun-section-title">05 · Economic Intelligence</h2>
+
+    <div class="oryun-grid-3">
+      <div class="oryun-card">
+        <div class="oryun-tag tag-orange">Signal</div>
+        <h3 class="oryun-card-title">Tourism Sensitivity</h3>
+        <p class="oryun-card-sub">Visitor volatility matters</p>
+        <p class="oryun-card-body">
+          Retail performance in some corridors remains closely linked to visitor sentiment and travel flows, making tourism signals strategically important.
+        </p>
+        <p class="oryun-implication"><b>Implication:</b> Operators need faster response models for shifts in visitor-heavy demand zones.</p>
+      </div>
+
+      <div class="oryun-card">
+        <div class="oryun-tag tag-blue">Signal</div>
+        <h3 class="oryun-card-title">Confidence Cycles</h3>
+        <p class="oryun-card-sub">Caution changes category behaviour</p>
+        <p class="oryun-card-body">
+          Consumers do not always stop spending during uncertainty — but they often redirect it toward categories that feel justified, useful or emotionally rewarding.
+        </p>
+        <p class="oryun-implication"><b>Implication:</b> Promotional strategy should reflect category psychology, not just blanket discount pressure.</p>
+      </div>
+
+      <div class="oryun-card">
+        <div class="oryun-tag tag-green">Signal</div>
+        <h3 class="oryun-card-title">Scenario Planning</h3>
+        <p class="oryun-card-sub">One forecast is no longer enough</p>
+        <p class="oryun-card-body">
+          Retailers increasingly need to prepare for multiple plausible trajectories rather than relying on a single demand outlook.
+        </p>
+        <p class="oryun-implication"><b>Implication:</b> Economic intelligence is becoming a strategic operating capability rather than a reporting layer.</p>
+      </div>
+    </div>
+
+    <div class="oryun-footer">
+      <h3>Final Take</h3>
+      <p>
+        Singapore retail is not becoming less stable. It is becoming less linear. The organisations that outperform will be those that recognise behavioural fluidity early, invest in technologies that improve decision quality, and integrate consumer and economic intelligence into strategy before shifts become fully visible to the market.
+      </p>
+    </div>
+  </div>
+</section>
+
+</div>
